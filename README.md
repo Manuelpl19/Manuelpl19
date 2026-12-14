@@ -21,7 +21,7 @@
 
 Actualmente estoy en **búsqueda activa de empleo**. Me especializo en crear aplicaciones web completas, desde la base de datos hasta la interfaz de usuario, cuidando tanto el rendimiento como la experiencia visual.
 
-- 🔭 **Trabajando en:** Nuevos proyectos con Microservicios y Arquitectura Hexagonal.
+- 🔭 **Trabajando en:** PWAs instalables con React 19 y Tailwind CSS 4, publicadas en GitHub Pages.
 - 💼 **Disponible para:** Contratación inmediata o proyectos freelance.
 
 ---
@@ -31,6 +31,8 @@ Actualmente estoy en **búsqueda activa de empleo**. Me especializo en crear apl
 **Frontend & UI**
 <p>
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" alt="Vue 3"/>
+  <img src="https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black" alt="Pinia"/>
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JS"/>
   <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
   <img src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
@@ -54,6 +56,18 @@ Actualmente estoy en **búsqueda activa de empleo**. Me especializo en crear apl
   <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
+
+---
+
+### ⭐ Proyectos destacados
+
+- ✂️ **[StyleCut](https://github.com/Manuelpl19/StyleCut)** — Gestión y reserva de citas para barberías con tienda integrada. React + Tailwind y API REST en Laravel con PostgreSQL, dockerizada. [Demo](https://stylecut-barber.netlify.app/)
+- 🚖 **[TakeMeAway](https://github.com/Manuelpl19/TakeMeAway)** — Plataforma de reserva de transporte privado con geolocalización, cálculo de rutas y tarificación dinámica. React + Leaflet y Laravel con Sanctum.
+- 💶 **[Control de gastos](https://manuelpl19.github.io/control-de-gastos/)** — PWA personal para gastos, suscripciones e inversión, con datos locales en el móvil.
+- 🏋️ **[Registro del gym](https://manuelpl19.github.io/registro-gym/)** — PWA de entrenamiento diario: ejercicios, series, calendario y evolución por ejercicio. React 19 + Tailwind CSS 4.
+- 🧺 **[Tenderete de ideas](https://manuelpl19.github.io/tenderete-ideas/)** — Tablero de ideas para escritorio con diseño propio. React 19 + Tailwind CSS 4.
+
+Las tres últimas son aplicaciones personales, simples y eficaces a propósito: sin servidor, con los datos guardados en local en mi propio dispositivo, pensadas para usarlas a diario.
 
 ---
 

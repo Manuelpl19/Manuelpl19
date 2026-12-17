@@ -61,8 +61,9 @@ Actualmente estoy en **búsqueda activa de empleo**. Me especializo en crear apl
 
 ### ⭐ Proyectos destacados
 
-- ✂️ **[StyleCut](https://github.com/Manuelpl19/StyleCut)** — Gestión y reserva de citas para barberías con tienda integrada. React + Tailwind y API REST en Laravel con PostgreSQL, dockerizada. [Demo](https://stylecut-barber.netlify.app/)
-- 🚖 **[TakeMeAway](https://github.com/Manuelpl19/TakeMeAway)** — Plataforma de reserva de transporte privado con geolocalización, cálculo de rutas y tarificación dinámica. React + Leaflet y Laravel con Sanctum.
+- ✂️ **[StyleCut](https://github.com/Manuelpl19/StyleCut)** — Gestión y reserva de citas para barberías con tienda integrada. React + Tailwind y API REST en Laravel 12 con PostgreSQL (Neon), dockerizada. [Demo](https://stylecut-barber.netlify.app/)
+- 🚖 **[TakeMeAway](https://github.com/Manuelpl19/TakeMeAway)** — Plataforma de reserva de transporte privado con geolocalización, cálculo de rutas y tarificación dinámica. React + Leaflet y API REST en Laravel 12 con Sanctum y PostgreSQL (Neon), con acceso de invitado. [Demo](https://takemyaway.netlify.app/)
+- 🎮 **[Game Explorer](https://github.com/Manuelpl19/VideojuegosReact)** — Explorador de videojuegos en React consumiendo la API de RAWG: buscador, filtros, paginación y fichas de detalle. [Demo](https://videojuegosreact.netlify.app/)
 - 💶 **[Control de gastos](https://manuelpl19.github.io/control-de-gastos/)** — PWA personal para gastos, suscripciones e inversión, con datos locales en el móvil.
 - 🏋️ **[Registro del gym](https://manuelpl19.github.io/registro-gym/)** — PWA de entrenamiento diario: ejercicios, series, calendario y evolución por ejercicio. React 19 + Tailwind CSS 4.
 - 🧺 **[Tenderete de ideas](https://manuelpl19.github.io/tenderete-ideas/)** — Tablero de ideas para escritorio con diseño propio. React 19 + Tailwind CSS 4.
